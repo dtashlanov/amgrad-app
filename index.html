@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>АМГРАД Подбор квартиры</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app">
+        <div id="home-screen" class="screen active"><div class="logo-container"><img src="images/logo.jpg" alt="Logo" class="logo"></div><div class="content"><h1>За 1 минуту подберем вам лучший вариант квартиры в макрорайоне "АМГРАД"</h1><p>Нажимайте на кнопку, отвечайте на простые вопросы и получайте самое выгодное предложение</p></div><button id="start-quiz-btn" class="main-btn">Подобрать квартиру</button></div>
+        <div id="quiz-screen" class="screen"><div class="progress-bar-container"><div id="progress-bar" class="progress-bar"></div></div><p id="progress-text" class="progress-text">Вопрос 1 из 4</p><div id="quiz-content"></div></div>
+        <div id="finish-screen" class="screen"><div class="logo-container"><img src="images/logo.jpg" alt="Logo" class="logo"></div><div class="content"><h1>Спасибо, что ответили на вопросы!</h1><p>Мы подготовили для вас подборку квартир, которая отвечает вашим требованиям.</p><p class="small-text">(На данном этапе это финальный экран. В следующей версии здесь будет каталог).</p><button id="back-to-home-btn" class="main-btn" style="margin-top: 20px;">Вернуться на главную</button></div></div>
+        <div id="promotions-screen" class="screen static-screen"><h1>Акции</h1><div id="promotions-list" class="list-container"></div></div>
+        <div id="promotion-detail-container"></div>
+        <div id="about-screen" class="screen static-screen"><img src="images/about-hero.jpg" alt="Вид на ЖК АМГРАД" class="about-hero-image"><h1>О проекте "АМГРАД"</h1><div class="about-content"><p class="about-intro">"АМГРАД" — это современный макрорайон от федерального девелопера "Глобал Вижн Девелопмент" с опытом работы более 20 лет. Наша цель — не просто строить дома, а создавать полноценную среду для комфортной и счастливой жизни.</p><div class="stats-grid"><div class="stat-card"><h3>№1</h3><p>Застройщик в регионе</p></div><div class="stat-card"><h3>20+ лет</h3><p>Опыта в девелопменте</p></div><div class="stat-card"><h3>Город в городе</h3><p>Наша ключевая концепция</p></div></div><h2>Наша философия</h2><p>Мы реализуем концепцию "город в городе", где все необходимое находится в шаговой доступности. Это пространство, где современные технологии строительства сочетаются с заботой о жителях и окружающей среде.</p><ul class="features-list"><li class="feature-item"><span>🎓</span> Школа на 1100 мест</li><li class="feature-item"><span>🧸</span> 4 детских сада</li><li class="feature-item"><span>🌳</span> Парковая зона и скверы</li><li class="feature-item"><span>⚽️</span> Спортивные и детские площадки</li><li class="feature-item"><span>🏥</span> Поликлиника для детей и взрослых</li></ul></div></div>
+        
+        <div id="catalog-screen" class="screen static-screen">
+            <h1>Каталог квартир</h1>
+            <div class="tabs">
+                <button class="tab-button active" data-type="all">Все</button>
+                <button class="tab-button" data-type="Студия">Студии</button>
+                <button class="tab-button" data-type="1-комнатная квартира">1-комн.</button>
+                <button class="tab-button" data-type="2-комнатная квартира">2-комн.</button>
+                <button class="tab-button" data-type="3-комнатная квартира">3-комн.</button>
+            </div>
+            <div id="catalog-list" class="list-container apartment-list">
+                <div class="loader">Загрузка квартир...</div>
+            </div>
+        </div>
+
+        <div id="quiz-results-screen" class="screen static-screen">
+            <button class="back-button" data-target="home-screen">← На главную</button>
+            <h1>Ваша подборка</h1>
+            <div id="quiz-results-list" class="list-container apartment-list">
+                </div>
+        </div>
+        
+        <div id="apartment-detail-screen" class="screen static-screen">
+             </div>
+
+    </div>
+
+    <nav class="bottom-menu">
+        <button class="menu-button active" data-target="home-screen"><span>🏠</span>Главная</button>
+        <button class="menu-button" data-target="promotions-screen"><span>🎁</span>Акции</button>
+        <button class="menu-button" data-target="about-screen"><span>🏢</span>О компании</button>
+        <button class="menu-button" data-target="catalog-screen"><span>📖</span>Каталог</button>
+    </nav>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
